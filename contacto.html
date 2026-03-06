@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacto rush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- BARRA SUPERIOR -->
+<header>
+    <div class="logo">
+      <img src="img/rush.png" alt="RUSH logo">
+  </div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">catalogo</a>
+        <a href="nosotros.html">nosotros</a>
+        <a href="contacto.html">contacto</a>
+   <div class="icono-user " onclick="abrirModal()">
+  <img src="img/pollito.png" alt="usuario">
+</div>
+      </nav>
+</header>
+<div id="modalRegistro" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal()">&times;</span>
+
+    <iframe
+      src="https://docs.google.com/forms/d/e/1FAIpQLSezfekwEI8x1go6HOk4QxeMeHO_95pVdI8pQztQgOge6I8PpQ/viewform?usp=header"
+      width="100%"
+      height="500"
+      frameborder="0">
+    </iframe>
+
+  </div>
+</div>
+<section class="contacto-social">
+  <div class="social-box">
+    <h2>Seguinos</h2>
+    <p>mira nuestros diseños y contactanos en:</p>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/rush_indumentaria1?igsh=dTIzcDM4M2Y3eHI0" target="_blank">
+        <img src="img/instagram.png" alt="Instagram">
+        <span>Instagram</span>
+      </a>
+
+      <a href="https://www.tiktok.com/@rush.indumentaria..1?_r=1&_t=ZS-94OCSu5WXkT" target="_blank">
+        <img src="img/tiktok.png" alt="TikTok">
+        <span>TikTok</span>
+      </a>
+      <a href="https://wa.me/5491130611139" target="_blank">
+        <img src="img/whatsapp.png" alt="whatsapp"
+        <span>whatsapp</span>
+      </a>
+    
+    </div>
+  </div>
+</section>
+<footer>
+    <p>© 2026 RUSH - Todos los derechos reservados</p>
+</footer>
+<script>
+function abrirModal() {
+  document.getElementById("modalRegistro").style.display = "flex";
+}
+
+function cerrarModal() {
+  document.getElementById("modalRegistro").style.display = "none";
+}
+</script>
+</body>
+</html>
